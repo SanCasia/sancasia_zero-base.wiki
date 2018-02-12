@@ -7,5 +7,5 @@ The source code of this series is located under `/demo/getting_started/`.
 
 
 [Part One: Hello World](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started/part1-hello_world)  
-[Part Two: Hello World](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started/part2-user_input_required)  
-[Part Three: Hello World](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started/part3-what_about_enemies)
+[Part Two: User Input Required](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started/part2-user_input_required)  
+[Part Three: What About Enemies](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started/part3-what_about_enemies)
