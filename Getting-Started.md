@@ -6,6 +6,6 @@ If you want to understand how develop basic games with the SanCasia game engine,
 The source code of this series is located under `/demo/getting_started/`.
 
 
-[Part One: Hello World](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started-part1-hello_world)  
-[Part Two: User Input Required](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started-part2-user_input_required)  
-[Part Three: What About Enemies](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started-part3-what_about_enemies)
+[Part One: Hello World](https://github.com/SanCasia/sancasia_zero-base/wiki/Part-One:-Hello-World)  
+[Part Two: User Input Required](https://github.com/SanCasia/sancasia_zero-base/wiki/Part-Two:-User-Input-Required)  
+[Part Three: What About Enemies](https://github.com/SanCasia/sancasia_zero-base/wiki/part3-what_about_enemies)
