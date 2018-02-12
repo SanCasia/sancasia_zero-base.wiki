@@ -122,3 +122,7 @@ export class PlayerFactory
   }
 }
 ```
+
+
+[Prev](https://github.com/SanCasia/sancasia_zero-base/wiki/Part-One:-Hello-World) | 
+[Next](https://github.com/SanCasia/sancasia_zero-base/wiki/Part-Three:-What-About-Enemies)
