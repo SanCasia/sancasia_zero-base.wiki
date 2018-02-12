@@ -97,5 +97,5 @@ Here a new entity is created. It is given a translate component which defines po
 Done! That's it!
 All you need now is a HTML page to host this code as well as the main canvas and the graphic and your ready to go!
 
-[Last](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started)  
-[Next](https://github.com/SanCasia/sancasia_zero-base/wiki/getting_started-part2-user_input_required)  
+[Prev](https://github.com/SanCasia/sancasia_zero-base/wiki/Getting-Started) | 
+[Next](https://github.com/SanCasia/sancasia_zero-base/wiki/Part-Two:-User-Input-Required)  
